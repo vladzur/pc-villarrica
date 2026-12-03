@@ -1,6 +1,6 @@
 # PC Villarrica
 
-Sitio web del Partido Comunista de Chile en Villarrica. Incluye la portada, la sección de noticias y la página «Quiénes somos». Es una aplicación de una sola página construida con Vue 3, Vuetify 4 y Vite 8, publicada en Firebase Hosting.
+Sitio web del Partido Comunista de Chile en Villarrica. Incluye la portada, la sección de noticias, la página «Quiénes somos» y una sección de militancia con enlace al portal de afiliación del Servel. Es una aplicación de una sola página construida con Vue 3, Vuetify 4 y Vite 8, publicada en Firebase Hosting.
 
 ## Stack
 
@@ -47,7 +47,7 @@ npm ci
 
 ## Pruebas
 
-La suite cubre la sanitización del contenido del RSS, la validación de enlaces, el servicio de noticias, el ciclo de carga y reintento, los enlaces sociales del pie y el montaje de la aplicación con Vuetify y Vue Router.
+La suite cubre la sanitización del contenido del RSS, la validación de enlaces, el servicio de noticias, el ciclo de carga y reintento, los enlaces sociales del pie, la tarjeta de militancia con su enlace al Servel y el montaje de la aplicación con Vuetify y Vue Router.
 
 ```sh
 npm run test:run

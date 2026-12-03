@@ -1,22 +1,27 @@
+<script setup>
+import MilitancyCard from '@/components/MilitancyCard.vue'
+import { PARTY_CELLS } from '@/config/party'
+</script>
+
 <template>
   <v-container>
     <v-card>
       <v-card-title>Acerca de nosotros</v-card-title>
       <v-card-text>
         <p>
-          Somos la célula “Hermanos Velásquez Mardones” del Partido Comunista de Chile en
-          Villarrica.
+          Somos el Partido Comunista de Chile en Villarrica. Nuestra historia y nuestra acción se
+          sostienen en dos células: “{{ PARTY_CELLS.historical }}”, con un aporte histórico
+          fundamental al desarrollo del Partido en la comuna, y “{{ PARTY_CELLS.active }}”, que hoy
+          participa activamente en los procesos políticos de Villarrica y la región.
         </p>
-        <p>
-          Estamos trabajando arduamente en la construcción de nuestro sitio web. Pronto, ofreceremos
-          contenido relevante y de interés para todos los habitantes de Villarrica.
+        <p class="mt-3">
+          Este sitio es un espacio de encuentro, información y organización. Aquí compartimos
+          nuestras ideas, noticias y actividades, y abrimos las puertas a quienes quieran sumarse.
         </p>
-        <p>
-          ¡Mantente atento! Muy pronto estaremos listos para compartir nuestras ideas, noticias y
-          actividades.
-        </p>
-        <p>¡Hasta pronto!</p>
       </v-card-text>
     </v-card>
+    <section aria-label="Militancia">
+      <MilitancyCard class="mt-6" />
+    </section>
   </v-container>
 </template>
