@@ -1,0 +1,6 @@
+dist
+coverage
+.firebase
+package-lock.json
+
+public/site.webmanifest

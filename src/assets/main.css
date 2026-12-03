@@ -1,3 +1,21 @@
-.router-link-active {
-  color: red;
+/*
+ * Vuetify 4 eliminó el reset universal de estilos.
+ * Se restablece solo lo necesario para conservar el diseño base del sitio.
+ */
+html,
+body,
+#app {
+  margin: 0;
+  padding: 0;
+  min-height: 100%;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p {
+  margin: 0;
 }
