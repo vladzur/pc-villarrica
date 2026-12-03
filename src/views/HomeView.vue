@@ -1,5 +1,7 @@
 <script setup>
 import BigBanner from '@/components/BigBanner.vue'
+import MilitancyCard from '@/components/MilitancyCard.vue'
+import { PARTY_CELLS } from '@/config/party'
 </script>
 <template>
   <BigBanner />
@@ -8,17 +10,33 @@ import BigBanner from '@/components/BigBanner.vue'
       <v-row>
         <v-col>
           <v-card>
-            <v-card-title>Bienvenidos al Partido Comunista de Chile en Villarrica</v-card-title>
-            <v-card-subtitle>Célula “Hermanos Velásquez Mardones”</v-card-subtitle>
+            <v-card-title
+              >Bienvenidas y bienvenidos al Partido Comunista de Chile en Villarrica</v-card-title
+            >
+            <v-card-subtitle>
+              Células “{{ PARTY_CELLS.historical }}” y “{{ PARTY_CELLS.active }}”
+            </v-card-subtitle>
             <v-card-text>
               <p>
-                Estamos trabajando arduamente en la construcción de nuestro sitio web. Pronto,
-                ofreceremos contenido relevante y de interés para todos los habitantes de
-                Villarrica. ¡Mantente atento! Muy pronto estaremos listos para compartir nuestras
-                ideas, noticias y actividades. ¡Hasta pronto!
+                El Partido Comunista de Chile en Villarrica se reconoce en dos células. La célula
+                “{{ PARTY_CELLS.historical }}” tiene un aporte histórico fundamental en la
+                construcción del Partido en la comuna. La célula “{{ PARTY_CELLS.active }}” impulsa
+                hoy la participación activa en los procesos políticos de Villarrica y la región.
+              </p>
+              <p class="mt-3">
+                Este sitio es un espacio de encuentro, información y organización. Aquí compartimos
+                nuestras ideas, noticias y actividades, y abrimos las puertas a quienes quieran
+                sumarse.
               </p>
             </v-card-text>
           </v-card>
+        </v-col>
+      </v-row>
+      <v-row>
+        <v-col cols="12">
+          <section id="militancia" aria-label="Militancia">
+            <MilitancyCard class="mt-6" />
+          </section>
         </v-col>
       </v-row>
     </v-container>
